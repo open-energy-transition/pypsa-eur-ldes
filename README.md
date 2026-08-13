@@ -17,7 +17,7 @@ SPDX-License-Identifier: CC-BY-4.0
 # PyPSA-Eur-LDES test tutorial
 <img src="https://raw.githubusercontent.com/open-energy-transition/oet-website/main/assets/img/oet-logo-red-n-subtitle.png" alt="Open Energy Transition Logo" width="260" height="100" align="right">
 
-This repository is a soft-fork of [PyPSA-Eur](https://github.com/pypsa/pypsa-eur) and contains the test tutorial shown during the first workshop for the **Task 4.2** of the **AVANGUARD** project. This documentation builds upon the workshop slides already presented and integrate them with further details on the tutorial configuration settings.
+This repository is a soft-fork of [PyPSA-Eur](https://github.com/pypsa/pypsa-eur) and contains the test tutorial shown during the first workshop for the **Task 4.2** of the **AVANGUARD** project. This documentation builds upon the workshop slides already presented and integrates them with further details on the tutorial configuration settings.
 
 Quick links:
 - OET soft fork of PyPSA-Eur: https://github.com/open-energy-transition/pypsa-eur
@@ -72,11 +72,9 @@ PyPSA-Eur model configurations are defined in configuration `.yaml` files and ar
   1) electricity storage technologies modelled with fixed duration (i.e., as `Storage Units`).
   2) adiabatic compressed air storage modelled without fixed duration (i.e., as `Store` + `Links` for charging and discharging power).
   >[!NOTE]
-  > PyPSA allows to model storage technologies either as `Storage Units` or `Store` + `Links`. For more details, see the slides presented during the workshop and this pypsa [example](https://docs.pypsa.org/latest/examples/replace-generator-storage-units-with-store/).
+  > PyPSA allows to model storage technologies either as `Storage Units` or `Store` + `Links`. For more details, see the slides presented during the workshop and this PyPsa [example](https://docs.pypsa.org/latest/examples/replace-generator-storage-units-with-store/).
 
-As for the defaul configuration, the tutorial setup shares overnight foresight, i.e., implying greenfiedl optimization, and uses 2013 as weather year. In addition, Table 1 summarizes the tutorial configuration settings, pointing out the definition of the specific settings and the differences compared to the default ones.
-
-**Table 1** — Cross-reference of the tutorial settings, one subsection per configuration section. The scenario-specific values refer to the two scenarios of [`scenarios.avanguard.test.yaml`](config/test/scenarios.avanguard.test.yaml). Definitions follow the [PyPSA-Eur configuration documentation](https://pypsa-eur.readthedocs.io/en/latest/configuration/#configuration).
+As for the defaul configuration, the tutorial setup shares overnight foresight, i.e., implying greenfiedl optimization, and uses 2013 as weather year. In addition, the tables below summarize the tutorial configuration settings, pointing out the definition of the specific settings and the differences compared to the default ones.
 
 ### `run`
 
