@@ -7,7 +7,7 @@ tutorial: false
 
 run:
   name:
-  #- "avanguard-test-sector-overnight-2030"
+  - "avanguard-test-sector-overnight-2030"
   - "avanguard-test-sector-overnight-2030-store"
   scenarios:
     enable: true
