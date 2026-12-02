@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: Contributors to PyPSA-Eur <https://github.com/pypsa/pypsa-eur>
+#
+# SPDX-License-Identifier: CC0-1.0
+
+# Workflow scenario: builds the two-node ES-PT network.
+# Adiabatic compressed air (pair) is modelled as Store + Links so that its
+# energy capacity can get a piecewise capital cost. The "reference" and
+# "piecewise" runs are solved from this network by
+# scripts/avanguard/solve_piecewise.py.
+
+avanguard-piecewise-es-pt:
+  electricity:
+    extendable_carriers:
+      StorageUnit: ["li-ion", lfp, vanadium, lair]
+      Store: [H2, pair]

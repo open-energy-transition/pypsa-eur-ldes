@@ -134,3 +134,11 @@ path = [
 ]
 SPDX-FileCopyrightText = "Open Energy Transition gGmbH"
 SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+    "data/avanguard/piecewise_capital_costs.csv",
+    "examples/avanguard/piecewise_ldes_standalone.ipynb",
+]
+SPDX-FileCopyrightText = "Open Energy Transition gGmbH"
+SPDX-License-Identifier = "CC-BY-4.0"

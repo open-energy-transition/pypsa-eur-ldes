@@ -1,0 +1,9 @@
+component,carrier,size_up_to,cost_factor,unit,note
+Store,pair,5000,1.00,MWh,first 5 GWh per node at full technology-data cost
+Store,pair,20000,0.80,MWh,next 15 GWh: 20% cheaper per additional MWh
+Store,pair,100000,0.65,MWh,next 80 GWh: 35% cheaper per additional MWh
+Store,pair,500000,0.55,MWh,100-500 GWh: 45% cheaper (last breakpoint = upper bound per node; well below the TWh-scale salt-cavern potential)
+Link,pair charger,500,1.00,MW,first 0.5 GW charging power per node at full technology-data cost (bicharger: holds the whole power cost)
+Link,pair charger,2000,0.80,MW,next 1.5 GW: 20% cheaper per additional MW
+Link,pair charger,5000,0.65,MW,next 3 GW: 35% cheaper per additional MW
+Link,pair charger,50000,0.55,MW,above 5 GW: 45% cheaper (last breakpoint = upper bound; set the real limit with --limit)
